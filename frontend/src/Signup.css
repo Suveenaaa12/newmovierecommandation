@@ -1,0 +1,164 @@
+/* Signup.css */
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("https://wallpapercave.com/wp/wp9110465.jpg") no-repeat center center/cover;
+  padding: 20px;
+}
+
+.signup-box {
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.signup-title {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #66fcf1;
+}
+
+.signup-subtitle {
+  font-size: 0.95rem;
+  color: #c5c6c7;
+  margin-bottom: 25px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #c5c6c7;
+}
+
+.form-group input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  background: #1f2833;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.form-group input:focus {
+  border: 1px solid #66fcf1;
+  box-shadow: 0 0 5px #66fcf1;
+}
+
+.signup-btn {
+  background: #66fcf1;
+  color: #0b0c10;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: #45a29e;
+  transform: scale(1.03);
+}
+
+.login-option {
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.login-link {
+  color: #66fcf1;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Genres Styles */
+.genre-subtitle {
+  font-size: 0.8rem;
+  color: #c5c6c7;
+  margin-bottom: 10px;
+}
+
+.genres-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #1f2833;
+  border-radius: 8px;
+  padding: 10px;
+  background: rgba(31, 40, 51, 0.3);
+}
+
+.genre-option {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.genre-option:hover {
+  background-color: rgba(102, 252, 241, 0.1);
+}
+
+.genre-option input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #66fcf1;
+}
+
+.genre-label {
+  font-size: 0.85rem;
+  color: #c5c6c7;
+  user-select: none;
+}
+
+.selected-genres {
+  font-size: 0.8rem;
+  color: #66fcf1;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .signup-box {
+    padding: 25px;
+  }
+
+  .signup-title {
+    font-size: 1.5rem;
+  }
+
+  .signup-btn {
+    font-size: 0.9rem;
+  }
+}

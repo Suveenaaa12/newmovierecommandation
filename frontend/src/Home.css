@@ -1,0 +1,188 @@
+/* Home.css */
+
+.home-container {
+  width: 100%;
+  color: #fff;
+  background: #0b0c10;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* HERO SECTION */
+.hero {
+  background: url("https://i.ibb.co/ScKftbh/movie-bg.jpg") center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #66fcf1;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #c5c6c7;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background: #66fcf1;
+  color: #0b0c10;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.hero-btn:hover {
+  background: #45a29e;
+}
+
+/* RECOMMENDED MOVIES */
+.recommendations {
+  padding: 40px 60px;
+  background: #1f2833;
+}
+
+.recommendations h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #66fcf1;
+  margin-bottom: 40px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.movie-card {
+  background: #0b0c10;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 15px;
+}
+
+.movie-info h3 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.movie-info p {
+  font-size: 0.95rem;
+  color: #c5c6c7;
+  margin-bottom: 10px;
+}
+
+.watch-btn {
+  display: inline-block;
+  background: #66fcf1;
+  color: #0b0c10;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.watch-btn:hover {
+  background: #45a29e;
+}
+
+/* FEATURES SECTION */
+.features {
+  background: #0b0c10;
+  padding: 50px 60px;
+}
+
+.features h2 {
+  text-align: center;
+  color: #66fcf1;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.feature {
+  background: #1f2833;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+}
+
+.feature h3 {
+  color: #66fcf1;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: #c5c6c7;
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .recommendations,
+  .features {
+    padding: 30px 20px;
+  }
+}
